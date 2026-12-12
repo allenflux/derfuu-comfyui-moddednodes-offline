@@ -1,0 +1,14 @@
+[project]
+name = "derfuu-comfyui-moddednodes-offline"
+description = "Offline-ready, memory-guarded repackaging of Derfuu_ComfyUI_ModdedNodes with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.2"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/derfuu-comfyui-moddednodes-offline"
+Upstream = "https://github.com/Derfuu/Derfuu_ComfyUI_ModdedNodes"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "Derfuu_ComfyUI_ModdedNodes (Offline)"
+Icon = ""
