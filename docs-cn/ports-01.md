@@ -1,4 +1,4 @@
-# Derfuu\_ComfyUI\_ModdedNodes · 接线图册
+# Derfuu ModdedNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `DF_To_text_(Debug)`　·　菜单 `Derfuu_Nodes/Debug`
 
-```mermaid
-flowchart LR
-    N["To text (Debug)"]
-    A["ANY · *"] -->|必填| N
-    N -->|输出| Z["SAME AS INPUT · *<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![To text (Debug) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +37,7 @@ flowchart LR
 
 工作流标识 `DF_Get_image_size`　·　菜单 `Derfuu_Nodes/Functions`
 
-```mermaid
-flowchart LR
-    N["Get image size"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get image size · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `DF_Get_latent_size`　·　菜单 `Derfuu_Nodes/Functions`
 
-```mermaid
-flowchart LR
-    N["Get latent size"]
-    A["latent · LATENT<br/>original · COMBO"] -->|必填| N
-    N -->|输出| Z["WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get latent size · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,17 +66,7 @@ flowchart LR
 
 工作流标识 `DF_Logic_node`　·　菜单 `Derfuu_Nodes/Functions`
 
-```mermaid
-flowchart LR
-    N["Logic node"]
-    A["Operation · COMBO<br/>CompareValue_A · *"] -->|必填| N
-    B["CompareValue_B · *<br/>OnTrue · *<br/>OnFalse · *"] -->|可选| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Logic node · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,15 +83,7 @@ flowchart LR
 
 工作流标识 `DF_Random`　·　菜单 `Derfuu_Nodes/Functions`
 
-```mermaid
-flowchart LR
-    N["Random"]
-    A["Value_A · FLOAT<br/>Value_B · FLOAT<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Random · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +98,7 @@ flowchart LR
 
 工作流标识 `DF_Absolute_value`　·　菜单 `Derfuu_Nodes/Functions/Converters`
 
-```mermaid
-flowchart LR
-    N["Absolute value"]
-    A["Value · FLOAT<br/>negative_out · COMBO"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Absolute value · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -162,15 +112,7 @@ flowchart LR
 
 工作流标识 `DF_Ceil`　·　菜单 `Derfuu_Nodes/Functions/Converters`
 
-```mermaid
-flowchart LR
-    N["Ceil"]
-    A["Value · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Ceil · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -183,15 +125,7 @@ flowchart LR
 
 工作流标识 `DF_Floor`　·　菜单 `Derfuu_Nodes/Functions/Converters`
 
-```mermaid
-flowchart LR
-    N["Floor"]
-    A["Value · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Floor · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +138,7 @@ flowchart LR
 
 工作流标识 `DF_Int_to_Float`　·　菜单 `Derfuu_Nodes/Functions/Converters`
 
-```mermaid
-flowchart LR
-    N["Int to Float"]
-    A["Value · INT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Int to Float · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -225,15 +151,7 @@ flowchart LR
 
 工作流标识 `DF_Search_In_Text`　·　菜单 `Derfuu_Nodes/Functions/String Operations`
 
-```mermaid
-flowchart LR
-    N["Search In Text"]
-    A["Text · STRING<br/>Pattern · STRING<br/>ConsiderRegister · BOOLEAN<br/>Mode · COMBO"] -->|必填| N
-    N -->|输出| Z["BOOLEAN<br/>OCCURRENCES · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Search In Text · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

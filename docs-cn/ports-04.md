@@ -1,4 +1,4 @@
-# Derfuu\_ComfyUI\_ModdedNodes · 接线图册
+# Derfuu ModdedNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)
 
@@ -12,15 +12,7 @@
 
 工作流标识 `DF_Text_Box`　·　菜单 `Derfuu_Nodes/Variables`
 
-```mermaid
-flowchart LR
-    N["Text Box"]
-    A["Text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Box · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

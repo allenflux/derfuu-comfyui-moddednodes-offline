@@ -1,4 +1,4 @@
-# Derfuu\_ComfyUI\_ModdedNodes · 接线图册
+# Derfuu ModdedNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `DF_String_Concatenate`　·　菜单 `Derfuu_Nodes/Functions/String Operations`
 
-```mermaid
-flowchart LR
-    N["String Concatenate"]
-    A["Prepend · STRING<br/>Append · STRING<br/>Delimiter · STRING"] -->|必填| N
-    N -->|输出| Z["TEXT · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Concatenate · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `DF_String_Replace`　·　菜单 `Derfuu_Nodes/Functions/String Operations`
 
-```mermaid
-flowchart LR
-    N["String Replace"]
-    A["Text · STRING<br/>Pattern · STRING<br/>Replace_With · STRING<br/>Mode · COMBO"] -->|必填| N
-    N -->|输出| Z["TEXT · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Replace · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,15 +52,7 @@ flowchart LR
 
 工作流标识 `DF_Divide`　·　菜单 `Derfuu_Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Divide"]
-    A["Numerator · FLOAT<br/>Denominator · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Divide · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +66,7 @@ flowchart LR
 
 工作流标识 `DF_Multiply`　·　菜单 `Derfuu_Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Multiply"]
-    A["Value_A · FLOAT<br/>Value_B · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Multiply · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -112,15 +80,7 @@ flowchart LR
 
 工作流标识 `DF_Power`　·　菜单 `Derfuu_Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Power"]
-    A["Value · FLOAT<br/>Exponent · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Power · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -134,15 +94,7 @@ flowchart LR
 
 工作流标识 `DF_Square_root`　·　菜单 `Derfuu_Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Square root"]
-    A["Value · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT<br/>FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Square root · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,15 +108,7 @@ flowchart LR
 
 工作流标识 `DF_Subtract`　·　菜单 `Derfuu_Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Subtract"]
-    A["Value_A · FLOAT<br/>Value_B · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Subtract · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +122,7 @@ flowchart LR
 
 工作流标识 `DF_Sum`　·　菜单 `Derfuu_Nodes/Math`
 
-```mermaid
-flowchart LR
-    N["Sum"]
-    A["Value_A · FLOAT<br/>Value_B · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sum · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +136,7 @@ flowchart LR
 
 工作流标识 `DF_Cosines`　·　菜单 `Derfuu_Nodes/Math/Trigonometry`
 
-```mermaid
-flowchart LR
-    N["Cosines"]
-    A["value · FLOAT<br/>type_ · COMBO<br/>arcCos · COMBO"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cosines · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -223,15 +151,7 @@ flowchart LR
 
 工作流标识 `DF_Sinus`　·　菜单 `Derfuu_Nodes/Math/Trigonometry`
 
-```mermaid
-flowchart LR
-    N["Sinus"]
-    A["value · FLOAT<br/>type_ · COMBO<br/>arcSin · COMBO"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sinus · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

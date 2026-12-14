@@ -1,4 +1,4 @@
-# Derfuu\_ComfyUI\_ModdedNodes · 接线图册
+# Derfuu ModdedNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `DF_Tangent`　·　菜单 `Derfuu_Nodes/Math/Trigonometry`
 
-```mermaid
-flowchart LR
-    N["Tangent"]
-    A["value · FLOAT<br/>type_ · COMBO<br/>arcTan · COMBO"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Tangent · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `DF_Conditioning_area_scale_by_ratio`　·　菜单 `Derfuu_Nodes/Modded nodes/Conditions`
 
-```mermaid
-flowchart LR
-    N["Conditioning area scale by ratio"]
-    A["conditioning · CONDITIONING<br/>modifier · FLOAT<br/>strength_modifier · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Conditioning area scale by ratio · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `DF_Image_scale_by_ratio`　·　菜单 `Derfuu_Nodes/Modded nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Image scale by ratio"]
-    A["image · IMAGE<br/>upscale_by · FLOAT<br/>upscale_method · COMBO<br/>crop · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image scale by ratio · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,15 +67,7 @@ flowchart LR
 
 工作流标识 `DF_Image_scale_to_side`　·　菜单 `Derfuu_Nodes/Modded nodes/Image`
 
-```mermaid
-flowchart LR
-    N["Image scale to side"]
-    A["image · IMAGE<br/>side_length · INT<br/>side · COMBO<br/>upscale_method · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image scale to side · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,15 +84,7 @@ flowchart LR
 
 工作流标识 `DF_Latent_Scale_by_ratio`　·　菜单 `Derfuu_Nodes/Modded nodes/Latent`
 
-```mermaid
-flowchart LR
-    N["Latent Scale by ratio"]
-    A["latent · LATENT<br/>modifier · FLOAT<br/>scale_method · COMBO<br/>crop · COMBO"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Scale by ratio · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +100,7 @@ flowchart LR
 
 工作流标识 `DF_Latent_Scale_to_side`　·　菜单 `Derfuu_Nodes/Modded nodes/Latent`
 
-```mermaid
-flowchart LR
-    N["Latent Scale to side"]
-    A["latent · LATENT<br/>side_length · INT<br/>side · COMBO<br/>scale_method · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Scale to side · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -165,15 +117,7 @@ flowchart LR
 
 工作流标识 `DF_DynamicPrompts_Text_Box`　·　菜单 `Derfuu_Nodes/Variables`
 
-```mermaid
-flowchart LR
-    N["DynamicPrompts Text Box"]
-    A["Text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DynamicPrompts Text Box · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,15 +130,7 @@ flowchart LR
 
 工作流标识 `DF_Float`　·　菜单 `Derfuu_Nodes/Variables`
 
-```mermaid
-flowchart LR
-    N["Float"]
-    A["Value · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,15 +143,7 @@ flowchart LR
 
 工作流标识 `DF_Integer`　·　菜单 `Derfuu_Nodes/Variables`
 
-```mermaid
-flowchart LR
-    N["Integer"]
-    A["Value · FLOAT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,15 +156,7 @@ flowchart LR
 
 工作流标识 `DF_Text`　·　菜单 `Derfuu_Nodes/Variables`
 
-```mermaid
-flowchart LR
-    N["Text"]
-    A["Text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
